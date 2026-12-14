@@ -1,0 +1,24 @@
+{
+    // Use IntelliSense to learn about possible attributes.
+    // Hover to view descriptions of existing attributes.
+    // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "debugpy",
+            "request": "launch",
+            "name": "Run 2gether Flask website",
+            "program": "${workspaceFolder}/app.py",
+            "python": "${workspaceFolder}/.venv/Scripts/python.exe",
+            "console": "integratedTerminal",
+            "env": {
+                "FLASK_DEBUG": "true"
+            },
+            "serverReadyAction": {
+                "pattern": "\\* Running on (https?://\\S+)",
+                "uriFormat": "%s/",
+                "action": "openExternally"
+            }
+        }
+    ]
+}

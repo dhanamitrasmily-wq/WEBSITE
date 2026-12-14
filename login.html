@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#68152e">
+  <meta name="description" content="Log in to your 2gether account.">
+  <title>Log In | 2gether</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="/" aria-label="2gether home"><span class="brand-mark">2<span>♡</span></span><span class="brand-name">2gether<span>Find your forever</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="/">Home</a><a href="/register.html">Create Profile</a><a href="/matches.html">Discover</a><a href="/connections.html">Connections</a><a href="/contact.html">Contact Us</a></nav>
+    <a class="button button-small button-outline header-cta" href="/register.html">Create Profile <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main>
+    <section class="page-banner page-banner-short"><div class="container page-banner-inner"><p class="eyebrow">Welcome back</p><h1>Your next chapter <em>awaits.</em></h1><p>Log in to see your introductions and continue where you left off.</p><div class="breadcrumb"><a href="/">Home</a><span>/</span><span>Log in</span></div></div></section>
+    <section class="form-section section-pad"><div class="container login-layout">
+      <div class="form-aside"><p class="eyebrow">A thoughtful hello</p><h2>Good to have you <em>back.</em></h2><p>Your profile and connections are saved securely, ready whenever you are.</p></div>
+      <div class="form-card login-card"><div class="form-card-heading"><div><span class="form-kicker">MEMBER LOGIN</span><h2>Log in to 2gether</h2></div></div>
+        <form id="login-form" data-next="{{ next_url|default('/matches.html') }}">
+          <label class="field"><span>Email address <b>*</b></span><input name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" required></label>
+          <label class="field"><span>Password <b>*</b></span><input name="password" type="password" autocomplete="current-password" required></label>
+          <p class="form-error" id="login-error" role="alert" hidden></p>
+          <button class="button button-primary form-submit" type="submit">Log in <span aria-hidden="true">→</span></button>
+          <p class="form-footnote">New to 2gether? <a href="/register.html">Create your profile</a>.</p>
+        </form>
+      </div>
+    </div></section>
+  </main>
+  <footer class="site-footer"><div class="container footer-bottom"><span>© <span data-current-year></span> 2gether. Made for meaningful connections.</span><span>With care, for your next chapter ♡</span></div></footer>
+</body>
+</html>

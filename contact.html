@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#68152e">
+  <meta name="description" content="Get in touch with the 2gether team.">
+  <title>Contact Us | 2gether</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="2gether home"><span class="brand-mark">2<span>♡</span></span><span class="brand-name">2gether<span>Find your forever</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="register.html">Create Profile</a><a href="matches.html">Discover</a><a href="connections.html">Connections</a><a class="active" href="contact.html">Contact Us</a></nav>
+    <a class="button button-small button-outline header-cta" href="register.html">Create Profile <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main>
+    <section class="page-banner contact-banner">
+      <div class="container page-banner-inner">
+        <p class="eyebrow">A thoughtful hello goes a long way</p>
+        <h1>We’re here to <em>listen.</em></h1>
+        <p>Questions, feedback, or a little good news—we’d love to hear what’s on your mind.</p>
+        <div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Contact</span></div>
+      </div>
+    </section>
+    <section class="contact-section section-pad">
+      <div class="container contact-layout">
+        <aside class="contact-aside">
+          <div class="contact-welcome-card">
+            <span class="contact-sparkle" aria-hidden="true">✦</span>
+            <p class="contact-kicker">A LITTLE NOTE FROM US</p>
+            <h2>Every good connection starts with <em>a conversation.</em></h2>
+            <p class="contact-welcome-copy">Tell us what you need. We’ll make space for your question and help point you in the right direction.</p>
+            <div class="contact-aside-rule"></div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">✉</span>
+              <span><small>OUR DEMO INBOX</small><a href="mailto:hello@2gether.example">hello@2gether.example</a></span>
+            </div>
+            <div class="contact-detail">
+              <span class="contact-detail-icon" aria-hidden="true">♡</span>
+              <span><small>WHAT YOU CAN EXPECT</small><span>A kind, thoughtful reply</span></span>
+            </div>
+          </div>
+          <div class="contact-note"><span aria-hidden="true">“</span><p>The beginning of a beautiful connection can be as simple as saying hello.</p></div>
+        </aside>
+        <div class="form-card contact-card">
+          <div class="form-card-heading">
+            <div><span class="form-kicker">SEND A NOTE</span><h2>How can we help?</h2></div>
+            <span class="contact-form-mark" aria-hidden="true">♡</span>
+          </div>
+          <form id="contact-form">
+            <div class="form-row">
+              <label class="field"><span>Your name <b>*</b></span><input type="text" name="name" placeholder="Your name" maxlength="80" autocomplete="name" required></label>
+              <label class="field"><span>Email address <b>*</b></span><input type="email" name="email" placeholder="you@example.com" maxlength="120" autocomplete="email" required></label>
+            </div>
+            <label class="field field-full"><span>What’s on your mind? <b>*</b></span><select name="subject" required><option value="" disabled selected>Choose a topic</option><option>My profile</option><option>Finding a match</option><option>Feedback or suggestion</option><option>Something else</option></select></label>
+            <label class="field field-full"><span>Your message <b>*</b></span><textarea name="message" rows="6" minlength="10" maxlength="1000" placeholder="Tell us a little more…" required></textarea><small class="contact-character-hint">A few details help us understand how we can help.</small></label>
+            <p class="form-error" id="contact-error" role="alert" hidden></p>
+            <button class="button button-primary form-submit" type="submit">Send your message <span aria-hidden="true">→</span></button>
+            <p class="form-footnote"><span aria-hidden="true">⌑</span> Demo form only: your message is not sent or stored on a server.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+    <section class="contact-faq-section">
+      <div class="container contact-faq-layout">
+        <div class="contact-faq-heading">
+          <p class="eyebrow">A few helpful details</p>
+          <h2>Good to <em>know.</em></h2>
+          <p>Here’s how this demo handles the information you enter.</p>
+        </div>
+        <div class="contact-faq-list">
+          <details>
+            <summary>Will this message reach the 2gether team?<span aria-hidden="true">+</span></summary>
+            <p>Not in this demo. The form validates your message and displays a confirmation in your browser, but it does not send or save the message.</p>
+          </details>
+          <details>
+            <summary>Where are profile details stored?<span aria-hidden="true">+</span></summary>
+            <p>Profiles you create are saved in this browser’s local storage on this device. They are not uploaded to a server.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

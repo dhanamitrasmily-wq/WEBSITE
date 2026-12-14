@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#68152e">
+  <meta name="description" content="Create your 2gether profile and start meeting people with shared values.">
+  <title>Create Your Profile | 2gether</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="2gether home"><span class="brand-mark">2<span>♡</span></span><span class="brand-name">2gether<span>Find your forever</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="register.html">Create Profile</a><a href="matches.html">Discover</a><a href="connections.html">Connections</a><a href="contact.html">Contact Us</a></nav>
+    <a class="button button-small button-outline header-cta" href="register.html">Create Profile <span aria-hidden="true">↗</span></a>
+  </div></header>
+
+  <main>
+    <section class="page-banner"><div class="container page-banner-inner"><p class="eyebrow">A lovely place to begin</p><h1>Your story starts <em>with you.</em></h1><p>Tell us a little about the person you are and the future you hope to share.</p><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Create profile</span></div></div></section>
+    <section class="form-section section-pad"><div class="container form-layout">
+      <aside class="form-aside"><p class="eyebrow">A note before you begin</p><h2>Be yourself.<br><em>That’s your best introduction.</em></h2><p>Share what feels right. A thoughtful profile helps the right people get to know you.</p><div class="aside-tip"><span>✦</span><p><strong>Your privacy matters.</strong><br>Your account details stay private; only your profile is visible to members.</p></div><div class="aside-steps"><span class="step-active">01 <small>Your details</small></span><span>02 <small>Your story</small></span><span>03 <small>Meet someone</small></span></div></aside>
+      <div class="form-card"><div class="form-card-heading"><div><span class="form-kicker">PROFILE REGISTRATION</span><h2>Let’s get to know you</h2></div><span class="required-note">* Required</span></div>
+        <section class="profile-quality-card" id="profile-quality" aria-live="polite">
+          <div class="profile-quality-heading"><span>Profile spotlight</span><strong id="profile-quality-count">0/4</strong></div>
+          <progress id="profile-quality-progress" max="4" value="0" aria-label="Profile spotlight readiness"></progress>
+          <p id="profile-quality-copy">Add a photo, education, a 100+ character introduction, and partner preferences to unlock a profile highlight.</p>
+        </section>
+        <form id="profile-form">
+          <div class="form-row account-fields" data-account-fields>
+            <label class="field"><span>Email address <b>*</b></span><input name="email" type="email" maxlength="254" autocomplete="email" placeholder="you@example.com" required></label>
+            <label class="field"><span>Password <b>*</b></span><input name="password" type="password" minlength="10" maxlength="256" autocomplete="new-password" placeholder="At least 10 characters" required><small class="field-hint">Use at least 10 characters.</small></label>
+          </div>
+          <div class="form-row">
+            <label class="field"><span>Full name <b>*</b></span><input name="name" type="text" placeholder="How should we call you?" maxlength="60" autocomplete="name" required></label>
+            <label class="field"><span>I am <b>*</b></span><select name="gender" required><option value="" disabled selected>Select one</option><option value="Woman">A woman</option><option value="Man">A man</option><option value="Non-binary">Non-binary</option></select></label>
+          </div>
+          <div class="form-row">
+            <label class="field"><span>Age <b>*</b></span><input name="age" type="number" min="18" max="100" placeholder="18 or older" required></label>
+            <label class="field"><span>City <b>*</b></span><input name="city" type="text" placeholder="Where are you based?" maxlength="60" autocomplete="address-level2" required></label>
+          </div>
+          <div class="form-row">
+            <label class="field"><span>Profession <b>*</b></span><input name="profession" type="text" placeholder="What do you do?" maxlength="80" required></label>
+            <label class="field"><span>Education</span><input name="education" type="text" placeholder="A little about your studies" maxlength="80"></label>
+          </div>
+          <div class="form-row">
+            <label class="field"><span>Religion / community</span><input name="religion" type="text" placeholder="Optional" maxlength="60"></label>
+            <label class="field"><span>Marital status</span><select name="maritalStatus"><option value="">Prefer not to say</option><option>Never married</option><option>Divorced</option><option>Widowed</option></select></label>
+          </div>
+          <div class="form-row">
+            <label class="field"><span>Height</span><select name="height"><option value="">Prefer not to say</option><option>Below 5'0"</option><option>5'0" – 5'3"</option><option>5'4" – 5'7"</option><option>5'8" – 5'11"</option><option>6'0" and above</option></select></label>
+            <label class="field"><span>Upload profile photos <small>(optional)</small></span><input name="photos" type="file" accept="image/jpeg,image/png,image/gif,image/webp" multiple aria-describedby="photo-upload-hint"><small class="field-hint" id="photo-upload-hint">Choose up to 5 JPEG, PNG, GIF or WebP images, each up to 700 KB.</small></label>
+          </div>
+          <label class="field field-full"><span>Family details <small>(optional)</small></span><textarea name="familyDetails" rows="3" maxlength="400" placeholder="Share a little about your family and background"></textarea></label>
+          <label class="field field-full"><span>Partner preferences <small>(optional)</small></span><textarea name="partnerPreferences" rows="3" maxlength="400" placeholder="What qualities and values matter to you?"></textarea></label>
+          <div class="form-row">
+            <label class="field"><span>Or use a photo URL <small>(optional)</small></span><input name="photo" type="url" placeholder="https://…"><small class="field-hint">Uploaded photos take priority over the photo URL.</small></label>
+            <div class="photo-preview-panel" id="photo-preview-panel" hidden><div class="photo-preview-list" id="photo-preview-list"></div><span><strong>Photo preview</strong><small>The first photo will be the main profile image.</small></span></div>
+          </div>
+          <label class="field field-full"><span>A little about you <b>*</b></span><textarea name="about" rows="4" minlength="20" maxlength="500" placeholder="What do you love, value, or hope to share with someone?" required></textarea><small class="field-hint">At least 20 characters. A few heartfelt details go a long way.</small></label>
+          <label class="checkbox-field"><input type="checkbox" name="consent" required><span>I confirm I’m at least 18 and agree to share this profile on this device. <b>*</b></span></label>
+          <p class="form-error" id="profile-error" role="alert" hidden></p>
+          <button class="button button-primary form-submit" type="submit">Create my profile <span aria-hidden="true">→</span></button>
+          <p class="form-footnote">Your account and profile are securely saved to the 2gether database.</p>
+          <p class="form-footnote">Already have an account? <a href="/login.html">Log in</a>.</p>
+        </form>
+      </div>
+    </div></section>
+  </main>
+</body>
+</html>

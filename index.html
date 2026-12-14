@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#68152e">
+  <meta name="description" content="Meet someone who shares your values. Find a meaningful connection with 2gether.">
+  <title>2gether | Find your forever</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html" aria-label="2gether home"><span class="brand-mark">2<span>♡</span></span><span class="brand-name">2gether<span>Find your forever</span></span></a>
+      <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a class="active" href="index.html">Home</a>
+        <a href="register.html">Create Profile</a>
+        <a href="matches.html">Discover</a>
+        <a href="connections.html">Connections</a>
+        <a href="contact.html">Contact Us</a>
+      </nav>
+      <a class="button button-small button-outline header-cta" href="register.html">Create Profile <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-wash"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span> A thoughtful way to meet</p>
+          <h1>Somewhere between <em>hello</em> and forever.</h1>
+          <p class="hero-text">Meet people who share your values, your hopes, and your idea of a life well lived. Your next chapter starts here.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="matches.html">Explore your matches <span aria-hidden="true">→</span></a>
+            <a class="text-link" href="#how-it-works">How it works <span aria-hidden="true">↓</span></a>
+          </div>
+          <div class="hero-proof"><div class="avatar-stack" aria-hidden="true"><span>R</span><span>A</span><span>S</span><span>+</span></div><p><strong>A community built around you</strong><br>Real people. Genuine intentions.</p></div>
+        </div>
+        <div class="hero-visual">
+          <div class="photo-frame">
+            <img src="images/hero-wedding-rings.jpg" alt="Two elegant gold wedding rings" fetchpriority="high">
+            <div class="photo-caption"><span class="caption-icon">♡</span><span><strong>Made for meaningful moments</strong><small>There’s someone out there for you.</small></span></div>
+          </div>
+          <div class="floating-note"><span class="note-spark">✦</span><span>Less swiping.<br><strong>More substance.</strong></span></div>
+          <span class="hero-orbit orbit-one"></span><span class="hero-orbit orbit-two"></span>
+        </div>
+      </div>
+      <div class="hero-bottom container"><span>01 — YOUR STORY</span><span>CURATED CONNECTIONS, MADE WITH CARE</span><span>SCROLL TO EXPLORE ↓</span></div>
+    </section>
+
+    <section class="home-search-section" aria-labelledby="home-search-title">
+      <div class="container home-search-card">
+        <div><p class="eyebrow">A thoughtful introduction starts here</p><h2 id="home-search-title">Find someone who feels like <em>home.</em></h2></div>
+        <form id="home-search-form" class="home-search-form" action="matches.html">
+          <label><span>Looking for</span><select name="gender"><option value="">Everyone</option><option value="Woman">Women</option><option value="Man">Men</option><option value="Non-binary">Non-binary</option></select></label>
+          <label><span>Age range</span><select name="age"><option value="">Any age</option><option value="22-25">22–25</option><option value="26-30">26–30</option><option value="31-35">31–35</option><option value="36-40">36–40</option></select></label>
+          <label class="home-search-city"><span>City or keyword</span><input name="q" type="search" placeholder="City, name, or profession"></label>
+          <button class="button button-primary" type="submit">Browse matches <span aria-hidden="true">→</span></button>
+        </form>
+      </div>
+    </section>
+
+    <section class="intro-section section-pad">
+      <div class="container intro-grid">
+        <div><p class="eyebrow">A little more intentional</p><h2>Because finding your person deserves <em>more than a swipe.</em></h2></div>
+        <div class="intro-copy"><p>2gether brings a little more heart to the way we meet. Share what matters to you, discover thoughtful profiles, and let the right conversations begin naturally.</p><a class="text-link" href="matches.html">See who you might meet <span aria-hidden="true">→</span></a></div>
+      </div>
+    </section>
+
+    <section class="features-section section-pad" id="how-it-works">
+      <div class="container">
+        <div class="section-heading"><div><p class="eyebrow">How it works</p><h2>Made for the way <em>love should feel.</em></h2></div><p>More thoughtful introductions. More space to be yourself. A more personal path to partnership.</p></div>
+        <div class="feature-grid">
+          <article class="feature-card" data-profile-card><span class="feature-number">01</span><span class="feature-icon">✳</span><h3>Start with your story</h3><p>Create a profile that feels like you: your values, your everyday joys, and the future you’re hoping to build.</p><a href="register.html" aria-label="Create your profile">↗</a></article>
+          <article class="feature-card feature-card-highlight"><span class="feature-number">02</span><span class="feature-icon">♡</span><h3>Meet with meaning</h3><p>Explore genuine profiles and discover people looking for the same kind of lasting connection.</p><a href="matches.html" aria-label="Explore matches">↗</a></article>
+          <article class="feature-card"><span class="feature-number">03</span><span class="feature-icon">✧</span><h3>Let a conversation bloom</h3><p>When someone catches your eye, send a little interest and take the first step at your own pace.</p><a href="matches.html" aria-label="Discover people">↗</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="home-benefits-section section-pad">
+      <div class="container home-benefits-layout">
+        <div><p class="eyebrow">Why choose us · Member benefits</p><h2>A thoughtful membership, <em>built around you.</em></h2><p>Your free membership brings your profile and introductions together—at a pace that feels right to you.</p><a class="text-link" href="contact.html">Get to know us <span aria-hidden="true">→</span></a></div>
+        <div class="home-benefit-list">
+          <article><span>01</span><div><h3>A profile with substance</h3><p>Share your values, family story, and the future you hope to build.</p></div></article>
+          <article><span>02</span><div><h3>Meaningful introductions</h3><p>Discover profiles that share your values and future goals.</p></div></article>
+          <article><span>03</span><div><h3>Privacy at your pace</h3><p>Your demo profile stays in this browser. You choose when to connect.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="quote-section"><div class="container quote-inner"><span class="quote-mark">“</span><blockquote>The best relationships begin when you feel free to be completely yourself.</blockquote><p>YOUR STORY. YOUR PACE. YOUR PERSON.</p></div></section>
+
+    <section class="closing-cta section-pad"><div class="container closing-inner"><div><p class="eyebrow">Your next chapter is waiting</p><h2>Ready to meet <em>your person?</em></h2></div><a class="button button-light" href="register.html">Create Profile <span aria-hidden="true">→</span></a></div></section>
+    <div class="modal-backdrop" id="profile-modal" hidden><section class="profile-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name"><button class="modal-close" type="button" aria-label="Close profile">×</button><div id="modal-content"></div></section></div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-main"><a class="brand brand-light" href="index.html"><span class="brand-mark">2<span>♡</span></span><span class="brand-name">2gether<span>Find your forever</span></span></a><p>A more thoughtful way to find the one you’re looking for.</p><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="register.html">Create Profile</a><a href="matches.html">Discover</a><a href="connections.html">Connections</a><a href="contact.html">Contact Us</a></nav></div><div class="container footer-bottom"><span>© <span data-current-year></span> 2gether. Made for meaningful connections.</span><span>With care, for your next chapter ♡</span></div></footer>
+</body>
+</html>

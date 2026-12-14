@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#68152e">
+  <meta name="description" content="Discover thoughtful profiles and meet someone special with 2gether.">
+  <title>Discover | 2gether</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="site-header"><div class="container nav-wrap">
+    <a class="brand" href="index.html" aria-label="2gether home"><span class="brand-mark">2<span>♡</span></span><span class="brand-name">2gether<span>Find your forever</span></span></a>
+    <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a href="register.html">Create Profile</a><a class="active" href="matches.html">Discover</a><a href="connections.html">Connections</a><a href="contact.html">Contact Us</a></nav>
+    <a class="button button-small button-outline header-cta" href="register.html">Create Profile <span aria-hidden="true">↗</span></a>
+  </div></header>
+  <main>
+    <section class="page-banner page-banner-short"><div class="container page-banner-inner"><p class="eyebrow">A good story could start here</p><h1>Meet someone <em>meaningful.</em></h1><p>Thoughtful profiles. Shared values. The beginning of something lovely.</p><div class="breadcrumb"><a href="index.html">Home</a><span>/</span><span>Discover</span></div></div></section>
+    <section class="matches-section section-pad"><div class="container">
+      <div class="matches-heading"><div><p class="eyebrow">A few people to meet</p><h2>Thoughtful introductions</h2><p class="matches-subtitle">A lovely place to begin a conversation.</p></div><a class="button button-primary" href="register.html">Create Profile <span aria-hidden="true">→</span></a></div>
+      <div class="filter-panel">
+        <label class="search-field"><span aria-hidden="true">⌕</span><input id="match-search" type="search" placeholder="Search by name, city, education or profession…" aria-label="Search profiles"></label>
+        <label class="filter-field"><span>Looking for</span><select id="gender-filter" aria-label="Filter by gender"><option value="">Everyone</option><option value="Woman">Women</option><option value="Man">Men</option><option value="Non-binary">Non-binary</option></select></label>
+        <label class="filter-field"><span>Age range</span><select id="age-filter" aria-label="Filter by age"><option value="">Any age</option><option value="18-21">18–21</option><option value="22-25">22–25</option><option value="26-30">26–30</option><option value="31-35">31–35</option><option value="36-40">36–40</option><option value="41-100">41+</option></select></label>
+        <label class="filter-field"><span>City</span><select id="city-filter" aria-label="Filter by city"><option value="">All cities</option></select></label>
+        <button class="clear-filters" id="clear-filters" type="button">Clear filters <span aria-hidden="true">↺</span></button>
+      </div>
+      <div class="results-line"><p id="results-count" aria-live="polite"></p><span><span class="online-dot"></span> Every profile has a story</span></div>
+      <div class="match-grid" id="match-grid" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden><span>♡</span><h3>No profiles found just yet</h3><p>Try adjusting your filters, or be the first to share your story.</p><a class="button button-primary" href="register.html">Create Profile <span aria-hidden="true">→</span></a></div>
+    </div></section>
+    <div class="modal-backdrop" id="profile-modal" hidden><section class="profile-modal" role="dialog" aria-modal="true" aria-labelledby="modal-name"><button class="modal-close" type="button" aria-label="Close profile">×</button><div id="modal-content"></div></section></div>
+  </main>
+</body>
+</html>
